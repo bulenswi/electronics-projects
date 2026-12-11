@@ -13,6 +13,7 @@ A collection of my personal electronics projects, custom PCB designs, ESP32 expe
 | ID | Project | Category | Status |
 | --- | --- | --- | --- |
 | PCB-ESP32-001 | [ESP32 Prototyping Board](projects/PCB-ESP32-001/README.md) | PCB / development tools | V001 — design-stage prototype |
+| EL-001 | [Universal Dual Channel Smart Solid State Relay](projects/EL-001/README.md) | Electronics / smart lighting | V0.1 — in development |
 
 [![ESP32 Prototyping Board — KiCad render](projects/PCB-ESP32-001/images/pcb-v001-top.png)](projects/PCB-ESP32-001/README.md)
 
