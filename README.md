@@ -18,7 +18,22 @@ A collection of my personal electronics projects, custom PCB designs, ESP32 expe
 
 ## Publication policy
 
-This repository is a public portfolio of selected projects. Each project records its revision, test status and available files. Editable development files and manufacturing outputs are shared only when specifically released; prototypes are not represented as validated products. Licensing is specified per project or marked as pending.
+This repository is a public portfolio of selected projects. Each project records its revision, test status and available files. Prototypes are not represented as validated products. Licensing is specified per project or marked as pending.
+
+| Information | Availability |
+| --- | --- |
+| Project descriptions and technical specifications | Public |
+| Photos and design previews | Public |
+| Documented test results | Public, when available |
+| Gerber and drill files | Upon request, for validated PCB revisions only |
+| Editable KiCad source files | Private |
+| Component libraries and development history | Private |
+
+### Manufacturing files
+
+Gerber and drill files for validated PCB revisions are available upon request, subject to individual approval. If you are interested in reproducing a project or exchanging technical ideas, feel free to contact me through my personal website: [www.wimbulens.be](https://www.wimbulens.be). Please mention the project ID and revision.
+
+Editable KiCad source files are not publicly distributed. Manufacturing files are not released for unvalidated prototypes.
 
 ## Related projects
 

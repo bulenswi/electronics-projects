@@ -47,9 +47,18 @@ The external controller supply jumper is not automatic USB/external power select
 | --- | --- |
 | V001 design preview | [Top-side render](images/pcb-v001-top.png) |
 | Project description | This page |
-| KiCad source / Gerbers | Not released |
+| Editable KiCad source | Private |
+| Gerber and drill files | Upon request after successful prototype validation; not yet available for V001 |
 | Physical test results | Pending |
 | License | Pending |
+
+### Manufacturing files
+
+Gerber and drill files for validated PCB revisions are available upon request. For this project, manufacturing files will only be considered for release after successful prototype tests and review of the final production export. Revision V001 is not yet available for manufacture.
+
+If you are interested in reproducing this project or exchanging technical ideas, feel free to contact me through my personal website: [www.wimbulens.be](https://www.wimbulens.be). Please mention project **PCB-ESP32-001** and the desired revision.
+
+Editable KiCad source files are not publicly distributed.
 
 **Prototype only. Not approved for fabrication or operation.**
 
